@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+pydantic
+sqlalchemy
+passlib
+python-multipart
+scikit-learn
+joblib
+pandas
+datasets==2.18.0
+Pillow
+beautifulsoup4
+matplotlib
+lxml
+gTTS
